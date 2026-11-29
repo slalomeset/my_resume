@@ -24,7 +24,7 @@ My path is not a typical one: eight years in the French Army as a team lead and 
 ## Experience
 
 ### STMicroelectronics — Senior Embedded Software Engineer
-March 2022 – Present · Le Bourget-du-Lac, France (690/2000)
+March 2022 – Present · Le Bourget-du-Lac, France (790/2000)
 
 ```
 Safety-oriented firmware for automotive UWB SoCs on ARM Cortex-M, RISC-V and FPGA platforms, tested with CMocka, Python/Gauge and Jenkins CI/CD.
@@ -32,8 +32,8 @@ Safety-oriented firmware for automotive UWB SoCs on ARM Cortex-M, RISC-V and FPG
 • Own the HTOL (High-Temperature Operating Life) qualification firmware, including releases, porting across silicon revisions and user documentation
 • Consolidated RF test firmware into the main baseline, simplifying test setup and improving test reliability
 • Debugged boot and memory configuration issues during silicon bring-up with external partners
-• Implement analog and RF stress scenarios for silicon qualification
-• Developed the low-level interface of a ROS/PlotJuggler diagnostic module adopted as a standard tool for system analysis
+• Implement analog and RF stress scenarios and on-die temperature sensing for silicon qualification; support RF performance debugging
+• Developed the low-level interface of a ROS/PlotJuggler diagnostic module adopted as a standard tool for system analysis, including RF signal visualization
 ```
 
 ### STMicroelectronics — Verification Lead and Development (Pre-PG)
@@ -83,13 +83,65 @@ Maintenance of critical energy infrastructure for strategic networks.
 • Built a culture of responsibility and precision for mission-critical operations
 ```
 
+## Education
+
+Enter each school as a separate LinkedIn entry (School / Degree / Field of study / Dates).
+
+### Savoie Mont Blanc University
+
+```
+Degree: Master's Degree
+Field of study: Networks and Telecommunications
+Dates: Sep 2018 – Aug 2020
+Grade: With Honours
+Description: Track: Electronics, Embedded Systems and Telecommunications (ESET)
+```
+
+### University of Franche-Comté
+
+```
+Degree: Bachelor's-level coursework (not completed)
+Field of study: Computer Science
+Dates: Sep 2020 – Aug 2021
+```
+
+### Toulouse 3 University "Paul Sabatier"
+
+```
+Degree: Bachelor's Degree
+Field of study: Electronics, Electrical Energy and Automation
+Dates: Sep 2016 – Aug 2018
+```
+
+### CNED "Centre National d'Enseignement à Distance"
+
+```
+Degree: BTS (Higher National Diploma)
+Field of study: Electrotechnics
+Dates: Sep 2014 – Aug 2016
+```
+
+### "Nicolae Balcescu" Land Forces Academy
+
+```
+Degree: Bachelor's Degree
+Field of study: Management of Military Organizations
+Dates: Sep 2002 – Aug 2006
+```
+
 ## Skills
 
 ```
-Embedded C · Bare-metal Programming · Firmware Bring-up · ARM Cortex-M · RISC-V · ISO 26262 · Python · Unit Testing · Jenkins · Git
+Embedded C · Bare-metal Firmware · Firmware Bring-up · Device Drivers · ARM Cortex-M · RISC-V · ISO 26262 · Python · Jenkins · Linux
 ```
 
-Suggested pinned top 3: Embedded C, Firmware Bring-up, ISO 26262.
+Suggested pinned top 3: Embedded C, Bare-metal Firmware, ARM Cortex-M.
+
+## Publishing checklist
+
+- Before editing, turn off Settings → Visibility → "Share profile updates with your network".
+- Update all sections in one session, then turn the setting back on if wanted.
+- Do not post the resumes publicly; use Open to Work ("Recruiters only") and upload the short PDF to Easy Apply saved resumes instead.
 
 ## Open items
 
