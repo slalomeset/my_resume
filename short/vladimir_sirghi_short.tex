@@ -30,19 +30,11 @@
 \input{glyphtounicode}
 \usepackage{parskip}
 \usepackage{graphicx}
-\usepackage{etoolbox}  % for conditional logic
 \usepackage{csquotes}
 \usepackage{footmisc}
 
 \renewcommand{\footnotesize}{\scriptsize} % réduit la taille des footnotes
 
-% is_long_version = true will render more detailed resume
-\newtoggle{is_long_version} % Define the boolean variable
-\ifdefined\shortversion
-  \settoggle{is_long_version}{false}
-\else
-  \settoggle{is_long_version}{true}
-\fi
 
 \pagestyle{fancy}
 
@@ -160,10 +152,8 @@
  \end{center}
 
 %----------- SUMMARY -----------
-\iftoggle{is_long_version}
-{
-  \section{Summary}
-  \small Senior Embedded Software Engineer with 8+ years of experience in semiconductor and automotive systems. Specializes in bare-metal C, firmware bring-up, hardware qualification, and safety-critical verification across ARM Cortex-M, RISC-V, and FPGA platforms.}{}
+\section{Summary}
+  \small Senior Embedded Software Engineer with 8+ years of experience in semiconductor and automotive systems. Specializes in bare-metal C, firmware bring-up, hardware qualification, and safety-critical verification across ARM Cortex-M, RISC-V, and FPGA platforms.
 \vspace{1em} % Add space here
 %----------- EXPERIENCE -----------
 

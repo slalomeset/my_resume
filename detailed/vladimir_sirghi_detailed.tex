@@ -30,15 +30,11 @@
 \input{glyphtounicode}
 \usepackage{parskip}
 \usepackage{graphicx}
-\usepackage{etoolbox}  % for conditional logic
 \usepackage{csquotes}
 \usepackage{footmisc}
 
 \renewcommand{\footnotesize}{\scriptsize} % réduit la taille des footnotes
 
-% is_long_version = true will render more detailed resume
-\newtoggle{is_long_version} % Define the boolean variable
-\settoggle{is_long_version}{false}
 
 \pagestyle{fancy}
 
@@ -156,11 +152,9 @@
  \end{center}
 
 %----------- SUMMARY -----------
-\iftoggle{is_long_version}
-{
-  \section{Personal Statement}
-  \small Seasoned Robotics Control Engineer specializing in autonomous vehicles. Expert in control theory, trajectory optimization, and reinforcement learning. Passionate continuous learner, working on numerous side projects and taking online courses.
-}{}
+\section{Personal Statement}
+\small Senior Embedded Software Engineer with 8+ years of experience in semiconductor and automotive systems. At STMicroelectronics, develops safety-oriented bare-metal C firmware for automotive Ultra-Wideband (UWB) SoCs on ARM Cortex-M, RISC-V, and FPGA platforms, covering silicon bring-up, HTOL qualification, test automation, and diagnostic tooling. Previously validated ISO 26262 safety mechanisms for automotive CMOS image sensors. Brings eight years of team leadership in the French Army and a rigorous, responsibility-driven approach to mission-critical work. Continuous learner, regularly following technical training in embedded systems, RTOS, and automotive safety.
+\vspace{1em}
 
 %----------- EXPERIENCE -----------
 
@@ -169,116 +163,114 @@
 
 \companyNameAndLocationHeading {\bref{https://www.st.com/}{STMicroelectronics}}{Le Bourget-du-lac, Auvergne-Rhône-Alpes, France}
 \titleAndDateHeading
-{Embedded Software Engineer -- Ultra-Wideband (UWB) Technology}{March 2022 \textbf{--} Present}
+{Senior Embedded Software Engineer -- Ultra-Wideband (UWB)}{March 2022 \textbf{--} Present}
 \outerBulletListStart
-\bulletItem{Developing firmware for ARM Cortex-M targets and FPGA SoC prototypes.}
-\bulletItem{Operating in an agile environment, managing milestones, stories, tasks, tickets, sprints, and pull requests.}
-\bulletItem{Providing support and guidance to external consultants throughout project execution.}
-\bulletItem{Collaborating with digital design, architecture, algorithm, and test teams ensuring alignment, quality, and compliance.}
-\bulletItem{Documenting firmware design specifications and requirements.}
-\bulletItem{Coding in C for automotive safety-oriented projects.}
-\bulletItem{Writing CMake scripts for C/C++ project build systems.}
-\bulletItem{Using GCC and GDB for compilation and debugging.}
-\bulletItem{Using and updating \bref{https://dev.st.com/stm32cube-docs/stm32u5-hal2/2.0.0-beta.1.1/docs/drivers/stm32u5xx_drivers_documentation.html}{LL\footnote{LL : Low Level} and HAL\footnote{HAL : Hardware Abstraction Layer}} libraries from ST for peripheral drivers.}
-\bulletItem{Bare-metal coding.}
-\bulletItem{Debugging and optimizing software in a cross-team environment.}
-\bulletItem{Using Git for versioning control in a project environment with multiple nested repositories.}
-\bulletItem{Addressing and reviewing pull-requests on GitHub.}
-\bulletItem{Developing in Windows, Linux, WSL, Windows-SSH-Linux environments.}
-\bulletItem{Writing Python and Bash scripts to automate tasks and improve efficiency.}
-\bulletItem{Creating unit tests using the \bref{https://cmocka.org/}{CMocka} framework to ensure code reliability.}
-\bulletItem{Writing integration tests with \bref{https://gauge.org/}{Gauge} and Python to ensure compliance, non-regression, and system stability.}
-\bulletItem{Using Jenkins automated tasks and tools, collaborating with the dev-ops for new automation.}
-\bulletItem{Leveraging \bref{https://www.ros.org/}{ROS\footnote{ROS : Robot Operating System}} for effective interpretation and processing of collected data.}
-\bulletItem{Maintaining HTOL\footnote{HTOL : High-Temperature Operating Life} firmware to support Quality Assurance testing purposes.}
-\bulletItem{Executing morning routines to analyze and report results from nightly non-regression tests, ensuring software stability.}
-\bulletItem{Achievements:}
-\begin{itemize}
-    \item Led verification activities resulting in a successful, on-time "Go" status for silicon pattern generation.
-    \item Implemented a software module to extract debug reports, parameters, PHY indicators, and CIR\footnote{CIR : Channel Impulse Response} data.
-    \item Enabled debug reports and CIR\footnotemark[5] data visualization via \bref{https://plotjuggler.io/}{PlotJuggler} tool.
-    \item The pipeline---debug module $\rightarrow$ ROS\footnotemark[3] $\rightarrow$ visualization---is extensively used for demo purposes and system analysis.
-    \item Managed firmware version control to ensure traceability between ARM and RISC-V firmware binaries.
-    \item Ensure the PIB\footnote{PIB : Parameter Information Base} is correctly initialized and consistently populated.
-    \item Designed and developed firmware to profile SoC power consumption.
-\end{itemize}
+\bulletItem{\textbf{Firmware development}}
+\innerBulletListStart
+\bulletItem{Develop safety-oriented bare-metal C firmware for automotive UWB SoCs on ARM Cortex-M, RISC-V, and FPGA SoC prototypes.}
+\bulletItem{Use and extend ST \bref{https://dev.st.com/stm32cube-docs/stm32u5-hal2/2.0.0-beta.1.1/docs/drivers/stm32u5xx_drivers_documentation.html}{Low-Level (LL) and Hardware Abstraction Layer (HAL)} peripheral drivers.}
+\bulletItem{Write firmware design specifications and requirements.}
+\bulletItem{Debug and optimize firmware with GCC and GDB during cross-team investigations.}
+\innerBulletListEnd
+\bulletItem{\textbf{Test \& validation}}
+\innerBulletListStart
+\bulletItem{Write unit tests with \bref{https://cmocka.org/}{CMocka} and integration tests with \bref{https://gauge.org/}{Gauge} and Python to ensure compliance, non-regression, and system stability.}
+\bulletItem{Analyze nightly non-regression results each morning and report on software stability.}
+\bulletItem{Maintain High-Temperature Operating Life (HTOL) firmware supporting Quality Assurance and silicon qualification.}
+\innerBulletListEnd
+\bulletItem{\textbf{Build, tooling \& automation}}
+\innerBulletListStart
+\bulletItem{Maintain CMake build systems for C/C++ projects.}
+\bulletItem{Automate recurring tasks with Python and Bash; work with DevOps to extend Jenkins pipelines.}
+\bulletItem{Manage Git workflows across multiple nested repositories; review and address pull requests on GitHub.}
+\bulletItem{Process and interpret collected data with \bref{https://www.ros.org/}{ROS (Robot Operating System)}.}
+\bulletItem{Develop across Windows, Linux, WSL, and remote SSH environments.}
+\innerBulletListEnd
+\bulletItem{\textbf{Collaboration \& delivery}}
+\innerBulletListStart
+\bulletItem{Work in Agile cycles: milestones, stories, sprints, tickets, and pull requests.}
+\bulletItem{Coordinate with digital design, architecture, algorithm, RF, test, and Quality teams to ensure alignment, quality, and compliance.}
+\bulletItem{Support and guide external consultants and partners throughout project execution.}
+\innerBulletListEnd
+\bulletItem{\textbf{Key contributions}}
+\innerBulletListStart
+\bulletItem{Own the UWB SoC HTOL qualification firmware, including releases, porting across silicon revisions, and user documentation.}
+\bulletItem{Consolidated RF test firmware into the main baseline, simplifying test setup and improving test reliability.}
+\bulletItem{Debugged boot and memory configuration issues during silicon bring-up with external partners.}
+\bulletItem{Implement analog and RF stress scenarios for silicon qualification.}
+\bulletItem{Developed the low-level interface of a ROS/\bref{https://plotjuggler.io/}{PlotJuggler} diagnostic module adopted as a standard tool for system analysis and demos, including RF signal visualization.}
+\bulletItem{Designed power profiling firmware to support measurement and optimization of SoC energy efficiency.}
+\bulletItem{Managed firmware versioning to keep multi-core firmware binaries traceable.}
+\bulletItem{Ensured consistent initialization of firmware configuration parameters.}
+\innerBulletListEnd
+\bulletItem{\textbf{Environment:} C, Python, Bash, CMake, GCC/GDB, Git/GitHub, Jenkins, CMocka, Gauge, ROS, PlotJuggler, Linux/WSL.}
 \outerBulletListEnd
-\vspace{1em} % Add space here
+\vspace{0.25em}
 
-\companyNameAndLocationHeading {\bref{https://www.st.com/}{STMicroelectronics}}{Le Bourget-du-lac, Auvergne-Rhône-Alpes, France}
 \titleAndDateHeading
-{Verification lead pre-pg}{March 2024 \textbf{--} December 2024}
+{Verification Lead and Development (Pre-PG)}{March 2024 \textbf{--} December 2024}
 \outerBulletListStart
-\bulletItem{Leading actions \& responsibilities:}
+\bulletItem{Coordinated verification efforts to support timely \enquote{Go} decisions for silicon pattern generation.}
+\bulletItem{\textbf{Leadership}}
 \innerBulletListStart
-\bulletItem{Defined \& regrouped actions in milestones for better visibility and progress tracking.}
-\bulletItem{Organized milestones in sprints, with clear objectives, including demo requirements.}
-\bulletItem{Assigned stories \& tasks to team members and myself within each sprint.}
-\bulletItem{Conducted regular reviews \& status meetings to review progress and apply corrections.}
-\bulletItem{Presented sprint demos to showcase progress and meet project targets.}
+\bulletItem{Defined and grouped actions into milestones for visibility and progress tracking.}
+\bulletItem{Organized milestones into sprints with clear objectives, including demo requirements.}
+\bulletItem{Assigned stories and tasks to team members and myself within each sprint.}
+\bulletItem{Ran regular reviews and status meetings to track progress and apply corrections.}
+\bulletItem{Presented sprint demos to show progress against project targets.}
 \innerBulletListEnd
-\bulletItem{Hands on contributions:}
+\bulletItem{\textbf{Hands-on engineering}}
 \innerBulletListStart
-\bulletItem{Contributed to features implementation, enhanced project functionalities.}
-\bulletItem{Implemented tests to ensure features reliability and performance.}
-\bulletItem{Code reviews.}
-\bulletItem{Bug fixing and troubleshooting.}
+\bulletItem{Contributed to feature implementation and project functionality.}
+\bulletItem{Implemented tests to ensure feature reliability and performance.}
+\bulletItem{Performed code reviews, bug fixing, and troubleshooting.}
 \innerBulletListEnd
 \outerBulletListEnd
+\vspace{1em}
 
 \companyNameAndLocationHeading
 {\bref{https://atos.net/}{Atos}}{Grenoble, Auvergne-Rhône-Alpes, France}
 \titleAndDateHeading
-{Test engineer: CMOS Image Sensors}{October 2020\textbf{--} February 2022}
+{Safety Test Engineer | CMOS Image Sensors}{October 2020 \textbf{--} February 2022}
 \outerBulletListStart
-\bulletItem{Developed Python testing scripts to verify that key safety mechanisms comply with automotive industry safety requirements, including:}
+\bulletItem{Developed Python test scripts verifying that safety mechanisms of automotive CMOS image sensors comply with ISO 26262 requirements, including:}
 \innerBulletListStart
-\bulletItem{MCU\footnote{MCU: Microcontroller Unit} watchdog, stack monitoring, lockstep}
-\bulletItem{Firmware global variables protection,}
-\bulletItem{Built-in self-tests (BIST)\footnote{BIST : Built-In Self Test}  at startup,}
-\bulletItem{Memory integrity, parity, BIST\footnotemark[8],}
-\bulletItem{CRC program protection,}
-\bulletItem{Clock BIST\footnotemark[8],}
-\bulletItem{PLL unlock detection,}
-\bulletItem{ASIL\footnote{ASIL : Automotive Safety Integrity Level.} diagnostic rows and columns,}
-\bulletItem{OTP\footnote{OTP : One-Time Programmable.} memory CRC,}
-\bulletItem{Supply monitoring blocks,}
-\bulletItem{Periodic voltage monitoring,}
-\bulletItem{Thermal monitoring,}
-\bulletItem{Periodic crack detection.}
+\bulletItem{\textbf{Core monitoring:} MCU (Microcontroller Unit) watchdog, stack monitoring, lockstep, and clock Built-In Self-Test (BIST).}
+\bulletItem{\textbf{Startup \& firmware:} BIST at startup, firmware global variable protection, and CRC program protection.}
+\bulletItem{\textbf{Memory \& data:} memory integrity, parity, memory BIST, and One-Time Programmable (OTP) memory CRC.}
+\bulletItem{\textbf{Clock \& supply:} PLL unlock detection, supply monitoring blocks, and periodic voltage monitoring.}
+\bulletItem{\textbf{Sensor \& environment:} Automotive Safety Integrity Level (ASIL) diagnostic rows and columns, thermal monitoring, and periodic crack detection.}
 \innerBulletListEnd
-
-\bulletItem{Documented tests specifications and reported on test results.}
+\bulletItem{Documented test specifications and reported test results for safety assessment.}
 \bulletItem{Used Git for version control and Jenkins for automation and continuous integration.}
-\bulletItem{Worked in an agile environment.}
+\bulletItem{Worked in an Agile environment.}
 \outerBulletListEnd
 \vspace{1em}
 
 \companyNameAndLocationHeading
 {\bref{https://www.st.com/}{STMicroelectronics}}{Grenoble, Auvergne-Rhône-Alpes, France}
 \titleAndDateHeading
-{Test engineer}{September 2018 \textbf{--} August 2020}
+{Test Engineer}{September 2018 \textbf{--} August 2020}
 \outerBulletListStart
-\bulletItem{Developed Python scripts for unitary, integration, and system tests on hardware and firmware components.}
-\bulletItem{Documented tests requierements and reported on test results.}
-\bulletItem{Used git for code versionning.}
-\bulletItem{Solved and addressed tickets and issues on both hw and fw components.}
+\bulletItem{Developed Python scripts for unit, integration, and system tests on hardware and firmware components.}
+\bulletItem{Documented test requirements and reported test results.}
+\bulletItem{Used Git for code versioning.}
+\bulletItem{Resolved tickets and issues affecting hardware and firmware components.}
 \outerBulletListEnd
 \vspace{1em}
 
 \companyNameAndLocationHeading
 {\bref{https://www.defense.gouv.fr/terre}{French Army}}{Laudun - l'Ardoise, Occitanie, France}
 \titleAndDateHeading
-{Electro-mechanical technician and team lead}{September 2010 \textbf{--} August 2018}
+{Team Lead and Electro-mechanical Specialist}{September 2010 \textbf{--} August 2018}
 \outerBulletListStart
 \bulletItem{Managed military electrical networks, ensuring power supply and operational readiness.}
-\bulletItem{Performed maintenance and troubleshooting on power plants and generator sets.}
-\bulletItem{Designed and installed military electrical networks in external operations.}
-\bulletItem{Led a team of military technicians, providing guidance, training, and support to ensure
-quality work and team cohesion.}
+\bulletItem{Performed preventive and corrective maintenance and troubleshooting on power plants and generator sets.}
+\bulletItem{Designed and installed military electrical networks during external operations.}
+\bulletItem{Led a team of military technicians, providing guidance, training, and support to ensure quality work and team cohesion.}
 \outerBulletListEnd
 \sectionListEnd
-\vspace{1em} % Add space here
+\vspace{1em}
 %----------- EDUCATION -----------
 \section{Education}
 \sectionListStart
@@ -300,7 +292,7 @@ quality work and team cohesion.}
 \bulletItem{High speed transmission}
 \bulletItem{Error detection and correction}
 \bulletItem{Computer architecture}
-\bulletItem{Principles of radiocomunication}
+\bulletItem{Principles of radiocommunication}
 \bulletItem{Antennas}
 \bulletItem{Communication bus systems and networks}
 \bulletItem{Integrated radio frequency components}
@@ -457,7 +449,7 @@ quality work and team cohesion.}
 
 \outerBulletListStart
 \bulletItem{ Python application running convolutional encoder on data}
-\bulletItem{ GUI (developed in QT) allowing the user to enter textual message in data field \& explicetly corrupt some bits}
+\bulletItem{ GUI (developed in QT) allowing the user to enter textual message in data field \& explicitly corrupt some bits}
 \bulletItem{ transmitting corrupted payload to the stm32fx via uart}
 \bulletItem{ stm32fx running a viterbi decoder and printing the fixed message on a lcd}
 \outerBulletListEnd
