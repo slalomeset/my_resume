@@ -163,7 +163,7 @@
 \iftoggle{is_long_version}
 {
   \section{Summary}
-  \small Senior Embedded Software Engineer with 8+ years of experience in semiconductor and automotive systems. Specializes in bare-metal C, firmware bring-up, hardware qualification, and safety-critical verification across ARM Cortex-M and FPGA platforms.}{}
+  \small Senior Embedded Software Engineer with 8+ years of experience in semiconductor and automotive systems. Specializes in bare-metal C, firmware bring-up, hardware qualification, and safety-critical verification across ARM Cortex-M, RISC-V, and FPGA platforms.}{}
 \vspace{1em} % Add space here
 %----------- EXPERIENCE -----------
 
@@ -174,44 +174,45 @@
 \titleAndDateHeading
 {Senior Embedded Software Engineer}{March 2022 \textbf{--} Present}
 \outerBulletListStart
-\bulletItem{Develop safety-critical firmware for automotive Ultra-Wideband (UWB) systems on ARM Cortex-M and FPGA platforms.}
-\bulletItem{Improve software reliability with CMocka unit tests and Python/Gauge automated integration tests.}
+\bulletItem{Develop safety-oriented firmware for automotive UWB SoCs on ARM Cortex-M, RISC-V, and FPGA platforms.}
+\bulletItem{Improve software reliability with CMocka unit tests and Python/Gauge integration tests run in Jenkins CI/CD.}
 \bulletItem{Support project predictability through active participation in Agile cycles and detailed technical documentation.}
-\bulletItem{Coordinate with multidisciplinary engineering teams to maintain system alignment and quality standards.}
-\bulletItem{Develop Python-based automated tests and monitor execution through Jenkins CI/CD pipelines.}
+\bulletItem{Coordinate with RF, design, and Quality teams and external partners to maintain system alignment.}
 \bulletItem{\textbf{Key Contributions:}}
 \begin{itemize}
-  \item Develop and maintain embedded firmware for UWB SoC HTOL (High-Temperature Operating Life) qualification, delivering successive releases with qualification test scenarios.
-  \item Port HTOL firmware across board and silicon revisions and support qualification runs with Quality, RF, and external partners.
-  \item Coordinate verification efforts to support timely "Go" decisions for silicon pattern generation.
-  \item Develop the low-level interface of a ROS/PlotJuggler diagnostic module adopted as a standard tool for system analysis.
-  \item Design power profiling firmware to support measurement and optimization of SoC energy efficiency.
+  \item Own the Ultra-Wideband (UWB) SoC HTOL (High-Temperature Operating Life) qualification firmware, including releases, porting across silicon revisions, and user documentation.
+  \item Consolidated RF test firmware into the main baseline, simplifying test setup and improving test reliability.
+  \item Debugged boot and memory configuration issues during silicon bring-up with external partners.
+  \item Implement analog and RF stress scenarios for silicon qualification.
+  \item Developed the low-level interface of a ROS/PlotJuggler diagnostic module adopted as a standard tool for system analysis, including RF signal visualization.
+  \item Designed power profiling firmware to support measurement and optimization of SoC energy efficiency.
 \end{itemize}
 \outerBulletListEnd
-\vspace{1em} % Add space here
+\vspace{0.25em}
 
-\companyNameAndLocationHeading {\bref{https://www.st.com/}{STMicroelectronics}}{Le Bourget-du-lac, France}
 \titleAndDateHeading
 {Verification Lead and Development (Pre-PG)}{March 2024 \textbf{--} December 2024}
 \outerBulletListStart
-    \bulletItem{\textbf{Methodology:} Lead Agile sprint planning and milestone tracking, coordinating team efforts around project targets and requirements.}
-    \bulletItem{\textbf{Engineering:} Contribute to feature development, debugging, and code reviews to deliver reliable technical outputs.}
+    \bulletItem{Coordinated verification efforts to support timely \enquote{Go} decisions for silicon pattern generation.}
+    \bulletItem{\textbf{Methodology:} Led Agile sprint planning and milestone tracking, coordinating team efforts around project targets and requirements.}
+    \bulletItem{\textbf{Engineering:} Contributed to feature development, debugging, and code reviews to deliver reliable technical outputs.}
 \outerBulletListEnd
+\vspace{1em}
 
 \companyNameAndLocationHeading
 {\bref{https://atos.net/}{Atos}}{Grenoble, Auvergne-Rhône-Alpes, France}
 \titleAndDateHeading
 {Safety Test Engineer | CMOS Image Sensors}{October 2020 \textbf{--} February 2022}
 \outerBulletListStart
-\bulletItem{Support compliance with automotive safety standard ISO 26262 by developing Python-based validation suites for CMOS image sensors.}
-\bulletItem{Validate hardware/software safety mechanisms (ASIL) to verify system integrity, including:}
+\bulletItem{Supported compliance with automotive safety standard ISO 26262 by developing Python-based validation suites for CMOS image sensors.}
+\bulletItem{Validated hardware/software safety mechanisms (ASIL) to verify system integrity, including:}
 \innerBulletListStart
     \bulletItem{\textbf{Core monitoring:} MCU watchdog, stack integrity, lockstep, and clock Built-In Self-Test (BIST).}
     \bulletItem{\textbf{Memory \& Data:} Memory parity/ECC, CRC program protection, and OTP integrity.}
     \bulletItem{\textbf{Environment:} Voltage, thermal monitoring, and periodic crack detection blocks.}
 \innerBulletListEnd
-\bulletItem{Collaborate within an Agile framework to document formal test specifications and produce detailed safety reports for certification purposes.}
-\bulletItem{Maintain quality through Git version control and Jenkins CI/CD automation.}
+\bulletItem{Collaborated within an Agile framework to document formal test specifications and produce detailed safety reports for certification purposes.}
+\bulletItem{Maintained quality through Git version control and Jenkins CI/CD automation.}
 \outerBulletListEnd
 \vspace{1em}
 
@@ -281,7 +282,7 @@
 \vspace{0.25em} % Add space here
 
 %----------- Professional Training -----------
-\section{Professional Trainings}
+\section{Professional Training}
 \outerBulletListStart
 \bulletItem{Writing secure firmware}
 \bulletItem{ISO26262 in Product Development}
@@ -299,9 +300,9 @@
 %----------- SKILLS -----------
 \section{Technical Expertise}
 \sectionListStart
-\bulletItem{\textbf{Core:} Embedded C (Advanced), Bare-metal, ARM Cortex-M, ISO 26262 (Automotive Safety).}
+\bulletItem{\textbf{Core:} Embedded C (Advanced), Bare-metal, ARM Cortex-M, RISC-V, Cache/MPU Configuration, ISO 26262 (Automotive Safety).}
 \bulletItem{\textbf{Scripting \& Quality:} Python, Bash, Jenkins CI/CD (User), CMocka, Gauge, Unit/Integration Testing.}
-\bulletItem{\textbf{Tools \& Protocols:} Git, CMake, OpenOCD, ROS, GDB, I2C, SPI, UART, CAN, SWD.}
+\bulletItem{\textbf{Tools \& Protocols:} Git, CMake, OpenOCD, ROS, PlotJuggler, GDB, CoreMark, I2C, SPI, UART, CAN, SWD, JTAG.}
 \bulletItem{\textbf{AI-Assisted Engineering:} GitHub Copilot, Prompt Engineering for Embedded Constraints, AI Code Auditing.}
 \sectionListEnd
 \vspace{1em} % Add space here
