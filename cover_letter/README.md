@@ -1,7 +1,8 @@
 # Job application workflow
 
-The `job_application_writer` agent creates a fact-grounded, offer-specific resume,
-cover letter, or both from a job offer and the canonical resume sources.
+The `resume_assistant` agent and its skills create a fact-grounded,
+offer-specific resume, cover letter, or both from a job offer and the canonical
+resume sources.
 
 ## Create an application
 
@@ -12,9 +13,10 @@ cover letter, or both from a job offer and the canonical resume sources.
    ```
 
 2. Paste the job offer and fill in the metadata fields.
-3. Select the `job_application_writer` agent in Copilot Chat.
-4. Ask for a tailored short resume, a cover letter, or both.
-5. Review `evidence.md` and the generated source files before using them.
+3. Select the `resume_assistant` agent in Copilot Chat, or call the skills directly:
+   `/offer-analyze` → `/tailor-resume` and/or `/cover-letter` →
+   `/confidentiality-check` → `/build-check`.
+4. Review `evidence.md` and the generated source files before using them.
 
 ## Output
 
