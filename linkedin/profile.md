@@ -9,54 +9,54 @@ Copy each code block into LinkedIn as plain text.
 Senior Embedded Software Engineer at STMicroelectronics | Embedded Firmware: Bare-metal C, Bring-up & Silicon Qualification | ARM Cortex-M, RISC-V | Automotive UWB & ISO 26262
 ```
 
-## About (1137/2600)
+## About (1036/2600)
 
 ```
 I'm a Senior Embedded Software Engineer at STMicroelectronics in France, developing firmware for automotive Ultra-Wideband (UWB) SoCs on ARM Cortex-M, RISC-V and FPGA platforms.
 
-My work centers on bare-metal C, firmware bring-up and hardware qualification. I own HTOL (High-Temperature Operating Life) qualification firmware, implement analog and RF stress scenarios, and debug boot and memory configuration during silicon bring-up with external partners. I build quality into the process with CMocka unit tests and Python/Gauge integration tests run in Jenkins CI/CD.
+Most of my work is bare-metal C, firmware bring-up and hardware qualification. I own the HTOL (High-Temperature Operating Life) qualification firmware, write analog and RF stress scenarios, and debug boot and memory configuration on new silicon with external partners. I test my code with CMocka unit tests and Python/Gauge integration tests that run in Jenkins CI/CD.
 
-Before that, I validated ISO 26262 safety mechanisms for automotive CMOS image sensors at Atos, and developed Python test automation for hardware and firmware at STMicroelectronics. I also coordinated verification and led Agile sprint planning ahead of key silicon milestones.
+Before that, I validated ISO 26262 safety mechanisms for automotive CMOS image sensors at Atos, and developed Python test automation for hardware and firmware at STMicroelectronics. In 2024 I also coordinated verification and ran sprint planning ahead of a silicon milestone.
 
-My path is not a typical one: eight years in the French Army as a team lead and electro-mechanical specialist, keeping critical energy infrastructure running, gave me a strong sense of responsibility and precision that I bring to engineering today. I work in French, Romanian and English.
+I came to engineering by an unusual route: eight years in the French Army as a team lead and electro-mechanical specialist, keeping critical power infrastructure running. I work in French, Romanian and English.
 ```
 
 ## Experience
 
 ### STMicroelectronics — Senior Embedded Software Engineer
-March 2022 – Present · Le Bourget-du-Lac, France (790/2000)
+March 2022 – Present · Le Bourget-du-Lac, France (755/2000)
 
 ```
 Safety-oriented firmware for automotive UWB SoCs on ARM Cortex-M, RISC-V and FPGA platforms, tested with CMocka, Python/Gauge and Jenkins CI/CD.
 
 • Own the HTOL (High-Temperature Operating Life) qualification firmware, including releases, porting across silicon revisions and user documentation
-• Consolidated RF test firmware into the main baseline, simplifying test setup and improving test reliability
+• Merged the RF test firmware into the main baseline, which simplified test setup
 • Debugged boot and memory configuration issues during silicon bring-up with external partners
 • Implement analog and RF stress scenarios and on-die temperature sensing for silicon qualification; support RF performance debugging
-• Developed the low-level interface of a ROS/PlotJuggler diagnostic module adopted as a standard tool for system analysis, including RF signal visualization
+• Developed the low-level interface of a ROS/PlotJuggler diagnostic module now a standard tool for system analysis, including RF signal visualization
 ```
 
 ### STMicroelectronics — Verification Lead and Development (Pre-PG)
-March 2024 – December 2024 (334/2000)
+March 2024 – December 2024 (300/2000)
 
 ```
 Verification coordination and development ahead of silicon pattern generation.
 
-• Coordinated verification efforts to support timely "Go" decisions for silicon pattern generation
-• Led Agile sprint planning and milestone tracking around project targets and requirements
-• Contributed to feature development, debugging and code reviews
+• Coordinated verification work ahead of the silicon pattern-generation milestone
+• Ran sprint planning and milestone tracking for the team
+• Kept developing features, debugging and reviewing code alongside the lead role
 ```
 
 ### Atos — Safety Test Engineer | CMOS Image Sensors
-October 2020 – February 2022 · Grenoble, France (488/2000)
+October 2020 – February 2022 · Grenoble, France (507/2000)
 
 ```
 ISO 26262 safety validation for automotive CMOS image sensors.
 
-• Developed Python-based validation suites supporting ISO 26262 compliance
+• Developed Python validation suites for automotive CMOS image sensors under ISO 26262
 • Validated ASIL safety mechanisms: MCU watchdog, stack integrity, lockstep, clock BIST, memory parity/ECC, CRC program protection, OTP integrity, voltage and thermal monitoring, and crack detection
-• Documented formal test specifications and safety reports for certification within an Agile framework
-• Maintained quality with Git and Jenkins CI/CD
+• Wrote formal test specifications and safety reports for certification, in an Agile team
+• Used Git and Jenkins CI/CD for versioning and automated test runs
 ```
 
 ### STMicroelectronics — Test Engineer
@@ -72,15 +72,15 @@ Test automation for hardware and firmware components.
 ```
 
 ### French Army — Team Lead and Electro-mechanical Specialist
-September 2010 – August 2018 · France (430/2000)
+September 2010 – August 2018 · France (334/2000)
 
 ```
 Maintenance of critical energy infrastructure for strategic networks.
 
-• Maintained the operational readiness of critical energy infrastructure in high-pressure environments
-• Mentored and trained junior technicians, promoting team cohesion and technical excellence
-• Applied preventive and corrective maintenance to keep strategic networks powered
-• Built a culture of responsibility and precision for mission-critical operations
+• Kept critical power infrastructure running, including under operational pressure
+• Trained and mentored junior technicians
+• Performed preventive and corrective maintenance to keep strategic networks powered
+• Led a technical team on mission-critical operations
 ```
 
 ## Education
@@ -194,6 +194,6 @@ Adjust locations and workplace types to your preference before saving.
 
 ## Open items
 
-- "(Pre-PG)" and the "Go" bullet are internal jargon; consider removing.
+- "(Pre-PG)" in the role title is internal jargon; consider removing.
 - Power profiling firmware is omitted to keep five bullets.
 - No "what I'm looking for" line in About.
