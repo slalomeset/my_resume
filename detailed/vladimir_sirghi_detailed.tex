@@ -153,7 +153,7 @@
 
 %----------- SUMMARY -----------
 \section{Personal Statement}
-\small Senior Embedded Software Engineer with 8+ years of experience in semiconductor and automotive systems. At STMicroelectronics, develops safety-oriented bare-metal C firmware for automotive Ultra-Wideband (UWB) SoCs on ARM Cortex-M, RISC-V, and FPGA platforms, covering silicon bring-up, HTOL qualification, test automation, and diagnostic tooling. Previously validated ISO 26262 safety mechanisms for automotive CMOS image sensors. Brings eight years of team leadership in the French Army and a rigorous, responsibility-driven approach to mission-critical work. Continuous learner, regularly following technical training in embedded systems, RTOS, and automotive safety.
+\small Senior Embedded Software Engineer with 8+ years of experience in semiconductor and automotive systems. At STMicroelectronics, writes safety-oriented bare-metal C firmware for automotive Ultra-Wideband (UWB) SoCs on ARM Cortex-M, RISC-V, and FPGA platforms: silicon bring-up, HTOL qualification, test automation, and diagnostic tools. Before that, validated ISO 26262 safety mechanisms for automotive CMOS image sensors. Spent eight years in the French Army as a team lead, keeping critical power infrastructure running. Regularly takes training in embedded systems, RTOS, and automotive safety.
 \vspace{1em}
 
 %----------- EXPERIENCE -----------
@@ -167,64 +167,67 @@
 \outerBulletListStart
 \bulletItem{\textbf{Firmware development}}
 \innerBulletListStart
-\bulletItem{Develop safety-oriented bare-metal C firmware for automotive UWB SoCs on ARM Cortex-M, RISC-V, and FPGA SoC prototypes.}
+\bulletItem{Write safety-oriented bare-metal C firmware for automotive UWB SoCs on ARM Cortex-M, RISC-V, and FPGA prototypes.}
 \bulletItem{Use and extend ST \bref{https://dev.st.com/stm32cube-docs/stm32u5-hal2/2.0.0-beta.1.1/docs/drivers/stm32u5xx_drivers_documentation.html}{Low-Level (LL) and Hardware Abstraction Layer (HAL)} peripheral drivers.}
 \bulletItem{Write firmware design specifications and requirements.}
-\bulletItem{Debug and optimize firmware with GCC and GDB during cross-team investigations.}
+\bulletItem{Debug and optimize firmware with GCC and GDB, often together with other teams.}
 \innerBulletListEnd
 \bulletItem{\textbf{Test \& validation}}
 \innerBulletListStart
-\bulletItem{Write unit tests with \bref{https://cmocka.org/}{CMocka} and integration tests with \bref{https://gauge.org/}{Gauge} and Python to ensure compliance, non-regression, and system stability.}
-\bulletItem{Analyze nightly non-regression results each morning and report on software stability.}
-\bulletItem{Maintain High-Temperature Operating Life (HTOL) firmware supporting Quality Assurance and silicon qualification.}
+\bulletItem{Write unit tests with \bref{https://cmocka.org/}{CMocka} and integration tests with \bref{https://gauge.org/}{Gauge} and Python to catch regressions.}
+\bulletItem{Check the nightly regression results each morning and report on software stability.}
+\bulletItem{Maintain the High-Temperature Operating Life (HTOL) firmware used by Quality for silicon qualification.}
+\bulletItem{Built an automated RSSI checker in the Python test framework that checks receptions at the sensitivity limit; used in the UWB and OQPSK sensitivity tests.}
 \innerBulletListEnd
 \bulletItem{\textbf{Build, tooling \& automation}}
 \innerBulletListStart
 \bulletItem{Maintain CMake build systems for C/C++ projects.}
 \bulletItem{Automate recurring tasks with Python and Bash; work with DevOps to extend Jenkins pipelines.}
-\bulletItem{Manage Git workflows across multiple nested repositories; review and address pull requests on GitHub.}
-\bulletItem{Process and interpret collected data with \bref{https://www.ros.org/}{ROS (Robot Operating System)}.}
+\bulletItem{Manage Git workflows across nested repositories and shared submodules; review pull requests from other engineers.}
+\bulletItem{Set up pre-commit hooks, Conventional Commits, and automatic code formatting for a firmware repository.}
+\bulletItem{Process and analyze collected data with \bref{https://www.ros.org/}{ROS (Robot Operating System)}.}
 \bulletItem{Develop across Windows, Linux, WSL, and remote SSH environments.}
 \innerBulletListEnd
 \bulletItem{\textbf{Collaboration \& delivery}}
 \innerBulletListStart
-\bulletItem{Work in Agile cycles: milestones, stories, sprints, tickets, and pull requests.}
-\bulletItem{Coordinate with digital design, architecture, algorithm, RF, test, and Quality teams to ensure alignment, quality, and compliance.}
-\bulletItem{Support and guide external consultants and partners throughout project execution.}
+\bulletItem{Work in Agile sprints with milestones, stories, tickets, and pull requests.}
+\bulletItem{Work daily with digital design, architecture, algorithm, RF, test, and quality teams.}
+\bulletItem{Support and guide external consultants and partners during the project.}
 \innerBulletListEnd
 \bulletItem{\textbf{Key contributions}}
 \innerBulletListStart
 \bulletItem{Own the UWB SoC HTOL qualification firmware, including releases, porting across silicon revisions, and user documentation.}
-\bulletItem{Consolidated RF test firmware into the main baseline, simplifying test setup and improving test reliability.}
+\bulletItem{Merged the RF test firmware into the main baseline, which simplified test setup.}
 \bulletItem{Debugged boot and memory configuration issues during silicon bring-up with external partners.}
-\bulletItem{Implement analog and RF stress scenarios for silicon qualification.}
-\bulletItem{Integrated on-die temperature sensor support and supported RF performance debugging.}
-\bulletItem{Developed the low-level interface of a ROS/\bref{https://plotjuggler.io/}{PlotJuggler} diagnostic module adopted as a standard tool for system analysis and demos, including RF signal visualization.}
-\bulletItem{Designed power profiling firmware to support measurement and optimization of SoC energy efficiency.}
-\bulletItem{Managed firmware versioning to keep multi-core firmware binaries traceable.}
-\bulletItem{Ensured consistent initialization of firmware configuration parameters.}
+\bulletItem{Implement analog and RF stress scenarios for silicon qualification, including RF Tx/Rx, CW, NVM read-disturb, and CoreMark CPU load tests.}
+\bulletItem{Implemented RSSI and noise-level computation for UWB, narrowband, and multi-millisecond (MMS) receptions in RISC-V PHY firmware; wrote the design documents and CMocka unit tests, and tuned gain against lab measurements.}
+\bulletItem{Added on-die temperature sensor support and helped debug RF performance.}
+\bulletItem{Developed the low-level interface of a ROS 2/\bref{https://plotjuggler.io/}{PlotJuggler} diagnostic module that streams firmware debug reports over SWO; now a standard tool for system analysis and demos, including RF signal visualization.}
+\bulletItem{Wrote power profiling firmware to measure SoC power consumption.}
+\bulletItem{Set up firmware versioning so each multi-core firmware binary can be traced to its source.}
+\bulletItem{Implemented PHY configuration defaults and a consistency checker for UWB, OQPSK, and radar modes.}
 \innerBulletListEnd
-\bulletItem{\textbf{Environment:} C, Python, Bash, CMake, GCC/GDB, Git/GitHub, Jenkins, CMocka, Gauge, ROS, PlotJuggler, Linux/WSL.}
+\bulletItem{\textbf{Environment:} C, Python, Bash, CMake, GCC/GDB, Git/GitHub, Jenkins, CMocka, Gauge, ROS 2, PlotJuggler, Linux/WSL.}
 \outerBulletListEnd
 \vspace{0.25em}
 
 \titleAndDateHeading
 {Verification Lead and Development (Pre-PG)}{March 2024 \textbf{--} December 2024}
 \outerBulletListStart
-\bulletItem{Coordinated verification efforts to support timely \enquote{Go} decisions for silicon pattern generation.}
+\bulletItem{Coordinated verification work ahead of the silicon pattern-generation milestone.}
 \bulletItem{\textbf{Leadership}}
 \innerBulletListStart
-\bulletItem{Defined and grouped actions into milestones for visibility and progress tracking.}
-\bulletItem{Organized milestones into sprints with clear objectives, including demo requirements.}
-\bulletItem{Assigned stories and tasks to team members and myself within each sprint.}
-\bulletItem{Ran regular reviews and status meetings to track progress and apply corrections.}
-\bulletItem{Presented sprint demos to show progress against project targets.}
+\bulletItem{Grouped work items into milestones so progress was easy to track.}
+\bulletItem{Split milestones into sprints with clear goals, including what to demo.}
+\bulletItem{Assigned stories and tasks to team members and myself in each sprint.}
+\bulletItem{Ran regular reviews and status meetings, and adjusted the plan when needed.}
+\bulletItem{Presented sprint demos showing progress against project targets.}
 \innerBulletListEnd
 \bulletItem{\textbf{Hands-on engineering}}
 \innerBulletListStart
-\bulletItem{Contributed to feature implementation and project functionality.}
-\bulletItem{Implemented tests to ensure feature reliability and performance.}
-\bulletItem{Performed code reviews, bug fixing, and troubleshooting.}
+\bulletItem{Kept developing features alongside the lead role.}
+\bulletItem{Wrote tests for the features.}
+\bulletItem{Reviewed code, fixed bugs, and debugged issues.}
 \innerBulletListEnd
 \outerBulletListEnd
 \vspace{1em}
@@ -234,7 +237,7 @@
 \titleAndDateHeading
 {Safety Test Engineer | CMOS Image Sensors}{October 2020 \textbf{--} February 2022}
 \outerBulletListStart
-\bulletItem{Developed Python test scripts verifying that safety mechanisms of automotive CMOS image sensors comply with ISO 26262 requirements, including:}
+\bulletItem{Developed Python test scripts checking the safety mechanisms of automotive CMOS image sensors against ISO 26262 requirements:}
 \innerBulletListStart
 \bulletItem{\textbf{Core monitoring:} MCU (Microcontroller Unit) watchdog, stack monitoring, lockstep, and clock Built-In Self-Test (BIST).}
 \bulletItem{\textbf{Startup \& firmware:} BIST at startup, firmware global variable protection, and CRC program protection.}
@@ -242,9 +245,9 @@
 \bulletItem{\textbf{Clock \& supply:} PLL unlock detection, supply monitoring blocks, and periodic voltage monitoring.}
 \bulletItem{\textbf{Sensor \& environment:} Automotive Safety Integrity Level (ASIL) diagnostic rows and columns, thermal monitoring, and periodic crack detection.}
 \innerBulletListEnd
-\bulletItem{Documented test specifications and reported test results for safety assessment.}
-\bulletItem{Used Git for version control and Jenkins for automation and continuous integration.}
-\bulletItem{Worked in an Agile environment.}
+\bulletItem{Wrote test specifications and reported test results for the safety assessment.}
+\bulletItem{Used Git and Jenkins CI/CD for versioning and automated test runs.}
+\bulletItem{Worked in an Agile team.}
 \outerBulletListEnd
 \vspace{1em}
 
@@ -265,10 +268,10 @@
 \titleAndDateHeading
 {Team Lead and Electro-mechanical Specialist}{September 2010 \textbf{--} August 2018}
 \outerBulletListStart
-\bulletItem{Managed military electrical networks, ensuring power supply and operational readiness.}
+\bulletItem{Ran military electrical networks and kept them powered and ready.}
 \bulletItem{Performed preventive and corrective maintenance and troubleshooting on power plants and generator sets.}
-\bulletItem{Designed and installed military electrical networks during external operations.}
-\bulletItem{Led a team of military technicians, providing guidance, training, and support to ensure quality work and team cohesion.}
+\bulletItem{Designed and installed military electrical networks during operations abroad.}
+\bulletItem{Led a team of military technicians: trained, guided, and supported them.}
 \outerBulletListEnd
 \sectionListEnd
 \vspace{1em}
@@ -372,7 +375,7 @@
 \titleAndDateHeading
 {\bref{https://github.com/slalomeset/diplomas/blob/main/military_academy.pdf}{ Bachelor's Degree in Management of Military Organizations }}{September 2002 \textbf{--} August 2006}
 \outerBulletListStart
-\bulletItem{Faculty of Military Management has the mission to form, at undergraduate and postgraduate level, officers for arms/military specialties of the Land Forces and also military and civilian specialists for other beneficiaries from the national defence system, public order and national security. The mission is in total accordance with the Institutional Strategy of “Nicolae Balcescu” Land Forces Academy and aims at creating general and specific professional competencies for the arms/military specialties: Artillery, Engineering, Defense CBRN, Transportation, Intendance, Finances and Accounting, Communications and Informatics.}
+\bulletItem{Officer training at the Faculty of Military Management for Land Forces specialties: artillery, engineering, CBRN defense, transportation, logistics, finance and accounting, and communications and IT.}
 \outerBulletListEnd
 
 \sectionListEnd
@@ -413,9 +416,9 @@
 \vspace{\vspaceAfterBullets}
 \bulletItem{\textbf{Embedded:}{ Bare-metal Firmware, Device Drivers (HAL/LL), ARM Cortex-M, RISC-V, FPGA Prototyping, Cache/MPU Configuration, ISO 26262 (Automotive Safety)}}
 \vspace{\vspaceAfterBullets}
-\bulletItem{\textbf{Tools:}{ Linux/Ubuntu, Git, CMake, GCC/GDB, OpenOCD, J-Link/ST-Link, Jenkins CI/CD, CMocka, Gauge, ROS, PlotJuggler, \LaTeX}}
+\bulletItem{\textbf{Tools:}{ Linux/Ubuntu, Git, CMake, GCC/GDB, OpenOCD, J-Link/ST-Link, Jenkins CI/CD, CMocka, Gauge, ROS 2, PlotJuggler, Doxygen, pre-commit, \LaTeX}}
 \vspace{\vspaceAfterBullets}
-\bulletItem{\textbf{Protocols:}{ I2C, SPI, UART, CAN, JTAG, SWD}}
+\bulletItem{\textbf{Protocols:}{ I2C, SPI, UART, CAN, JTAG, SWD, SWO}}
 \vspace{\vspaceAfterBullets}
 
 \bulletItem{\textbf{Continued Education:} \bref{https://github.com/slalomeset/certificates/blob/main/UdemyCoursesCertification.pdf}{click\&check certificates} }

@@ -165,7 +165,7 @@
 {Senior Embedded Software Engineer}{March 2022 \textbf{--} Present}
 \outerBulletListStart
 \bulletItem{Develop safety-oriented firmware for automotive UWB SoCs on ARM Cortex-M, RISC-V, and FPGA platforms.}
-\bulletItem{Write CMocka unit tests and Python/Gauge integration tests that run in Jenkins CI/CD.}
+\bulletItem{Write CMocka unit tests and Python/Gauge integration tests that run in Jenkins CI/CD, including an RSSI checker.}
 \bulletItem{Work in Agile sprints and write the technical documentation for my deliverables.}
 \bulletItem{Work daily with RF, design, and quality teams, and with external partners.}
 \bulletItem{\textbf{Key Contributions:}}
@@ -174,8 +174,9 @@
   \item Merged the RF test firmware into the main baseline, which simplified test setup.
   \item Debugged boot and memory configuration issues during silicon bring-up with external partners.
   \item Implement analog and RF stress scenarios and on-die temperature sensing for silicon qualification; support RF performance debugging.
-  \item Developed the low-level interface of a ROS/PlotJuggler diagnostic module now a standard tool for system analysis, including RF signal visualization.
-  \item Wrote power profiling firmware used to measure and reduce SoC power consumption.
+  \item Implemented RSSI and noise-level computation in RISC-V PHY firmware, with design docs and unit tests.
+  \item Developed the SWO interface of a ROS 2/PlotJuggler diagnostic module now a standard tool for system analysis, including RF signal visualization.
+  \item Wrote power profiling firmware to measure SoC power consumption.
 \end{itemize}
 \outerBulletListEnd
 \vspace{0.25em}
@@ -292,7 +293,7 @@
 \sectionListStart
 \bulletItem{\textbf{Core:} Embedded C, Bare-metal Firmware, Device Drivers (HAL/LL), ARM Cortex-M, RISC-V, Cache/MPU Configuration, ISO 26262 (Automotive Safety).}
 \bulletItem{\textbf{Scripting \& Quality:} Python, Bash, Jenkins CI/CD, CMocka, Gauge, Unit/Integration Testing.}
-\bulletItem{\textbf{Tools \& Protocols:} Linux, Git, CMake, OpenOCD, ROS, PlotJuggler, GDB, CoreMark, I2C, SPI, UART, CAN, SWD, JTAG.}
+\bulletItem{\textbf{Tools \& Protocols:} Linux, Git, CMake, OpenOCD, ROS, PlotJuggler, GDB, CoreMark, I2C, SPI, UART, CAN, SWD, SWO, JTAG.}
 \bulletItem{\textbf{AI-Assisted Engineering:} GitHub Copilot, Prompt Engineering for Embedded Constraints, AI Code Auditing.}
 \sectionListEnd
 \vspace{1em} % Add space here
